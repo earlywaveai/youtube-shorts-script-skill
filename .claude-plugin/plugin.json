@@ -1,0 +1,11 @@
+{
+  "name": "early-wave-short-script",
+  "displayName": "Short Script by Early Wave",
+  "version": "1.0.0",
+  "description": "Writes YouTube Shorts, Reels and TikTok scripts that sound like a person telling a story, with a picture and a sound for every line.",
+  "author": { "name": "Early Wave", "url": "https://animation-agent.whop.site/script-skill" },
+  "homepage": "https://animation-agent.whop.site/script-skill",
+  "repository": "https://github.com/earlywaveai/youtube-shorts-script-skill",
+  "license": "MIT",
+  "keywords": ["youtube-shorts", "script", "storytelling", "reels", "tiktok", "animation"]
+}

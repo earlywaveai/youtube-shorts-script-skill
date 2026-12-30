@@ -1,0 +1,12 @@
+{
+  "name": "early-wave",
+  "description": "Free skills by Early Wave for making short videos with Claude.",
+  "owner": { "name": "Early Wave" },
+  "plugins": [
+    {
+      "name": "early-wave-short-script",
+      "source": "./",
+      "description": "Writes YouTube Shorts, Reels and TikTok scripts that sound like a person telling a story, with a picture and a sound for every line."
+    }
+  ]
+}
